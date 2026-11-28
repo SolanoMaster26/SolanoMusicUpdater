@@ -1,1 +1,1 @@
-private const val UPDATE_TXT_URL = "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/update.txt"
+https://www.mediafire.com/file/ip3fnqc4qejkl4r/SolanoMusic1.10.apk/file
